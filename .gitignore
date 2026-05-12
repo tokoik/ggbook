@@ -13,7 +13,6 @@ CTestTestfile.cmake
 _deps/
 
 # Compiled files (fallback if built in-source)
-/texture0
 /core
 a.out
 *.o
@@ -56,6 +55,7 @@ Thumbs.db
 *.VC.db
 *.aps
 *.msi
+desktop.ini
 
 # Xcode / Mac
 xcuserdata/
